@@ -1,0 +1,24 @@
+/* Variantes estáticas de cor dos cartões e altura das ondas. */
+
+.wave-height-19 { --h: 19px; }
+.wave-height-36 { --h: 36px; }
+.wave-height-58 { --h: 58px; }
+.tile-basicos { --tile: #A8D49A; }
+.tile-alimentacao { --tile: #A8D5BA; }
+.tile-emocoes { --tile: #F4A6A6; }
+.tile-emergencia { --tile: #F59A9D; }
+.tile-agua { --tile: #cee8f8; }
+.tile-comida { --tile: #ffe3ac; }
+.tile-feliz { --tile: #f9d3a6; }
+.tile-banheiro { --tile: #dbe8f8; }
+.tile-eu { --tile: #e9d8f3; }
+.tile-quero { --tile: #f8dfab; }
+.tile-sim { --tile: #dbeacb; }
+.tile-nao { --tile: #f9d1d1; }
+.tile-obrigado { --tile: #ffe6b0; }
+.tile-escola { --tile: #d8e5fa; }
+.tile-casa { --tile: #e0ecd4; }
+.tile-terapia { --tile: #f2d9e8; }
+.tile-lazer { --tile: #fae3b5; }
+.tile-ajuda { --tile: #f7d0ce; }
+.tile-dor { --tile: #ffe0db; }
